@@ -1,0 +1,10 @@
+/YTLoader.zip
+/screenshot.png
+/__pycache__/
+/release/
+/build/
+/dist/
+/tmp/
+/python/
+/app.ico
+/*.spec
